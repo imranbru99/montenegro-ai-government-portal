@@ -1,0 +1,565 @@
+{
+  "name": "Montenegro",
+  "slug": "montenegro",
+  "iso2": "ME",
+  "accent": "#C40308",
+  "capital": "Podgorica",
+  "officialName": "Montenegro",
+  "tagline": "Podgorica desks for the Health Insurance Fund and the tax administration",
+  "population": "≈620,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "Montenegrin"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Health Insurance Fund steps written for the Ministry of Health",
+    "Maritime Affairs kept as its own portfolio",
+    "Municipality routing for Podgorica, Nikšić, and Bar"
+  ],
+  "priorityServices": [
+    "health",
+    "education-science-innovation",
+    "finance",
+    "labour-social-welfare",
+    "internal-affairs",
+    "maritime-affairs"
+  ],
+  "nationalFocus": "Sending Health Insurance Fund, school, and tax files to the Podgorica ministry that owns them.",
+  "geo": {
+    "levels": [
+      "Municipality",
+      "Urban municipality",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Podgorica",
+        "districts": [
+          {
+            "name": "Podgorica City",
+            "areas": [
+              "Centar",
+              "Preko Morače",
+              "Zabjelo"
+            ]
+          },
+          {
+            "name": "Golubovci",
+            "areas": [
+              "Golubovci",
+              "Mataguži",
+              "Goričani"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nikšić",
+        "districts": [
+          {
+            "name": "Nikšić",
+            "areas": [
+              "Centar",
+              "Humci",
+              "Ozren"
+            ]
+          },
+          {
+            "name": "Župa",
+            "areas": [
+              "Župa",
+              "Bogetići",
+              "Rastovci"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bar",
+        "districts": [
+          {
+            "name": "Bar",
+            "areas": [
+              "Bar",
+              "Sutomore",
+              "Šušanj"
+            ]
+          },
+          {
+            "name": "Stari Bar",
+            "areas": [
+              "Stari Bar",
+              "Bjeliši",
+              "Čeluga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herceg Novi",
+        "districts": [
+          {
+            "name": "Herceg Novi",
+            "areas": [
+              "Herceg Novi",
+              "Igalo",
+              "Topla"
+            ]
+          },
+          {
+            "name": "Bijela",
+            "areas": [
+              "Bijela",
+              "Kumbor",
+              "Đenovići"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bijelo Polje",
+        "districts": [
+          {
+            "name": "Bijelo Polje",
+            "areas": [
+              "Centar",
+              "Nikoljac",
+              "Rakonje"
+            ]
+          },
+          {
+            "name": "Nedakusi",
+            "areas": [
+              "Nedakusi",
+              "Rasovo",
+              "Lozna"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pljevlja",
+        "districts": [
+          {
+            "name": "Pljevlja",
+            "areas": [
+              "Centar",
+              "Ševari",
+              "Moćevac"
+            ]
+          },
+          {
+            "name": "Gradac",
+            "areas": [
+              "Gradac",
+              "Kosanica",
+              "Bobovo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state. The prime minister leads the government, which is responsible to Parliament.",
+  "executive": "President Jakov Milatović is head of state. Prime Minister Milojko Spajić has led the government since 31 October 2023, with later portfolio changes recorded in the cabinet table. Verified 2 December 2026.",
+  "repoDescription": "Montenegro citizen desk for Prime Minister Milojko Spajić's government, the Ministry of Health, and the Health Insurance Fund in Podgorica.",
+  "sources": [
+    "https://www.gov.me/",
+    "https://en.wikipedia.org/wiki/Government_of_Montenegro"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health sets policy for the Health Insurance Fund and public hospitals.",
+      "services": [
+        {
+          "name": "Health insurance status",
+          "description": "A resident checks status with the Health Insurance Fund Residents of Montenegro file this with Ministry of Health."
+        },
+        {
+          "name": "Chosen doctor",
+          "description": "A person registers a chosen doctor Residents of Montenegro file this with Ministry of Health."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "A chosen doctor refers a patient to a public hospital Residents of Montenegro file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts Health insurance status when the applicant lives outside the main city",
+        "A Chosen doctor file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Hospital referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health insurance status packet, matching the civil identity record.",
+        "Scan Chosen doctor supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health insurance status",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident checks status with the Health Insurance Fund Residents of Montenegro file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health insurance status form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health insurance status at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-science-innovation",
+      "name": "Ministry of Education, Science and Innovation",
+      "icon": "GraduationCap",
+      "description": "Education, Science and Innovation runs schools and higher education Residents of Montenegro use Ministry of Education, Science and Innovation for this work.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a public school Residents of Montenegro file this with Ministry of Education, Science and Innovation."
+        },
+        {
+          "name": "Matura certificate",
+          "description": "A graduate requests a matura certificate Residents of Montenegro file this with Ministry of Education, Science and Innovation."
+        },
+        {
+          "name": "University enrollment",
+          "description": "An admitted student enrolls at the public university Residents of Montenegro file this with Ministry of Education, Science and Innovation."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts School place when the applicant lives outside the main city",
+        "A Matura certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on University enrollment after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan Matura certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Montenegro file this with Ministry of Education, Science and Innovation."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Education, Science and Innovation and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance oversees the tax administration Residents of Montenegro use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "A person or business registers with the tax administration Residents of Montenegro file this with Ministry of Finance."
+        },
+        {
+          "name": "Income declaration",
+          "description": "A taxpayer files the income declaration Residents of Montenegro file this with Ministry of Finance."
+        },
+        {
+          "name": "VAT file",
+          "description": "A business opens a VAT file Residents of Montenegro file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts Tax registration when the applicant lives outside the main city",
+        "A Income declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on VAT file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax registration packet, matching the civil identity record.",
+        "Scan Income declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business registers with the tax administration Residents of Montenegro file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax registration form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax registration at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-welfare",
+      "name": "Ministry of Labour and Social Welfare",
+      "icon": "HandHeart",
+      "description": "Labour and Social Welfare pays social benefits and records employment Residents of Montenegro use Ministry of Labour and Social Welfare for this work.",
+      "services": [
+        {
+          "name": "Social benefit claim",
+          "description": "A person claims a social benefit Residents of Montenegro file this with Ministry of Labour and Social Welfare."
+        },
+        {
+          "name": "Pension file",
+          "description": "An insured person opens a pension file Residents of Montenegro file this with Ministry of Labour and Social Welfare."
+        },
+        {
+          "name": "Unemployment registration",
+          "description": "A job seeker registers at the employment office Residents of Montenegro file this with Ministry of Labour and Social Welfare."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts Social benefit claim when the applicant lives outside the main city",
+        "A Pension file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Unemployment registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social benefit claim packet, matching the civil identity record.",
+        "Scan Pension file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social benefit claim",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person claims a social benefit Residents of Montenegro file this with Ministry of Labour and Social Welfare."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social benefit claim form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social benefit claim at Ministry of Labour and Social Welfare and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal Affairs issues identity documents and covers the police Residents of Montenegro use Ministry of Internal Affairs for this work.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Citizens apply for the identity card Residents of Montenegro file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Passport",
+          "description": "Citizens apply for a passport Residents of Montenegro file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Residence registration",
+          "description": "A household registers a residence Residents of Montenegro file this with Ministry of Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts Identity card when the applicant lives outside the main city",
+        "A Passport file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card packet, matching the civil identity record.",
+        "Scan Passport supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for the identity card Residents of Montenegro file this with Ministry of Internal Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card at Ministry of Internal Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "maritime-affairs",
+      "name": "Ministry of Maritime Affairs",
+      "icon": "Ship",
+      "description": "Maritime Affairs covers ports, the flag, and coastal administration Residents of Montenegro use Ministry of Maritime Affairs for this work.",
+      "services": [
+        {
+          "name": "Vessel paper",
+          "description": "An owner updates a vessel paper Residents of Montenegro file this with Ministry of Maritime Affairs."
+        },
+        {
+          "name": "Port dues query",
+          "description": "A skipper asks about port dues Residents of Montenegro file this with Ministry of Maritime Affairs."
+        },
+        {
+          "name": "Coastal permit",
+          "description": "A business asks which coastal permit is required Residents of Montenegro file this with Ministry of Maritime Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts Vessel paper when the applicant lives outside the main city",
+        "A Port dues query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Coastal permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Vessel paper packet, matching the civil identity record.",
+        "Scan Port dues query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Vessel paper",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An owner updates a vessel paper Residents of Montenegro file this with Ministry of Maritime Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Vessel paper form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Vessel paper at Ministry of Maritime Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "Ministry of Tourism",
+      "icon": "Plane",
+      "description": "The Ministry of Tourism categorizes accommodation and promotes the coast and the mountains.",
+      "services": [
+        {
+          "name": "Accommodation categorization",
+          "description": "A guesthouse applies for categorization Residents of Montenegro file this with Ministry of Tourism."
+        },
+        {
+          "name": "Tourist tax query",
+          "description": "A host asks how the tourist tax is recorded Residents of Montenegro file this with Ministry of Tourism."
+        },
+        {
+          "name": "Winter-season notice",
+          "description": "A mountain operator reads a winter-season notice Residents of Montenegro file this with Ministry of Tourism."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts Accommodation categorization when the applicant lives outside the main city",
+        "A Tourist tax query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Winter-season notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Accommodation categorization packet, matching the civil identity record.",
+        "Scan Tourist tax query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Accommodation categorization",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A guesthouse applies for categorization Residents of Montenegro file this with Ministry of Tourism."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Accommodation categorization form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Accommodation categorization at Ministry of Tourism and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spatial-planning",
+      "name": "Ministry of Spatial Planning, Urbanism and State Property",
+      "icon": "Home",
+      "description": "This ministry covers planning permits and state property Residents of Montenegro use Ministry of Spatial Planning, Urbanism and State Property for this work.",
+      "services": [
+        {
+          "name": "Planning permit",
+          "description": "An owner applies for a planning permit Residents of Montenegro file this with Ministry of Spatial Planning, Urbanism and State Property."
+        },
+        {
+          "name": "State property query",
+          "description": "A person asks whether a plot is state property Residents of Montenegro file this with Ministry of Spatial Planning, Urbanism and State Property."
+        },
+        {
+          "name": "Legalization file",
+          "description": "An owner asks about legalizing an existing building Residents of Montenegro file this with Ministry of Spatial Planning, Urbanism and State Property."
+        }
+      ],
+      "commonIssues": [
+        "In Montenegro, which counter accepts Planning permit when the applicant lives outside the main city",
+        "A State property query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Legalization file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Planning permit packet, matching the civil identity record.",
+        "Scan State property query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Planning permit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An owner applies for a planning permit Residents of Montenegro file this with Ministry of Spatial Planning, Urbanism and State Property."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Planning permit form must match the identity document Montenegro already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Planning permit at Ministry of Spatial Planning, Urbanism and State Property and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
